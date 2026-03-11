@@ -1,5 +1,5 @@
 
-<h1 align="center">Snapdeal.com Clone</h1>
+<h1 align="center">Snapdeal.com </h1>
 <h3 align="center"> GrabDeal (Unique Name )</h3>
 <img src="https://user-images.githubusercontent.com/96861847/213928241-cd1725bf-128d-4150-b4f4-faf51803a17a.png"
 " alt="grabDeal"/>
